@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Movie Mine</title>
+    <title>Movie Database</title>
 </head>
 
 
 <body style="font-family: Arial, sans-serif; text-align: center; background-color: #121212; color: #eaeaea;">
-    <h1 style="color: #ff7a1a;">Movie Mine</h1>
+    <h1 style="color: #ff7a1a;">Movie Database</h1>
     <nav>
         <a href="index.html" style="color: #ff7a1a;">Home</a> |
         <a href="search.html" style="color: #ff7a1a;">Search</a> |
@@ -17,48 +17,63 @@
         <a href="contact.html" style="color: #ff7a1a;">Contact</a>
     </nav>
 
-<h1 style="color: #ff7a1a;">Top 5 Movies</h1>
+    <main class="container py-5">
+        <h1>Top 5 Movies</h1>
+        <p>Search for any movie on the Search page.</p>
 
-<ul style="font-size: 30px; color: #eaeaea; list-style-position: inside; padding: 0;">
-            <li>
-            The Shawshank Redemption
-            <br>
-            <img src="https://upload.wikimedia.org/wikipedia/en/8/81/ShawshankRedemptionMoviePoster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="The Shawshank Redemption" width="500">
-            <br>
-            <a href="https://www.rottentomatoes.com/m/shawshank_redemption" style="color: #ff7a1a;">View on Rotten Tomatoes</a>
-        </li>
+        <div class="row g-4 mt-2 justify-content-center">
 
-        <li>
-            The Godfather
-            <br>
-            <img src="https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_.jpg" alt="The Godfather" width="500">
-            <br>
-            <a href="https://www.rottentomatoes.com/m/godfather" style="color: #ff7a1a;">View on Rotten Tomatoes</a>
-        </li>
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card movie-card h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="h4 card-title movie-title">The Shawshank Redemption</h2>
+                        <img src="https://upload.wikimedia.org/wikipedia/en/8/81/ShawshankRedemptionMoviePoster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="The Shawshank Redemption" class="img-fluid mb-3 align-self-start">
+                        <a href="https://www.rottentomatoes.com/m/shawshank_redemption" class="movie-link mt-auto">View on Rotten Tomatoes</a>
+                    </div>
+                </article>
+            </div>
 
-        <li>
-            The Dark Knight
-            <br>
-            <img src="https://thumb.wikimedia.org/wikipedia/en/thumb/1/1c/The_Dark_Knight_%282008_film%29.jpg/250px-The_Dark_Knight_%282008_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="The Dark Knight" width="500">   
-            <br>
-            <a href="https://www.rottentomatoes.com/m/the_dark_knight" style="color: #ff7a1a;">View on Rotten Tomatoes</a>
-        </li>
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card movie-card h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="h4 card-title movie-title">The Godfather</h2>
+                        <img src="https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_.jpg" alt="The Godfather" class="img-fluid mb-3 align-self-start">
+                        <a href="https://www.rottentomatoes.com/m/godfather" class="movie-link mt-auto">View on Rotten Tomatoes</a>
+                    </div>
+                </article>
+            </div>
 
-        <li>
-            The Lord of the Rings: The Return of the King
-            <br>
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyfE1mCzEAwHXRWhgfrVoVz2D0vpwi2wNqy0I-I1qTURwIKyLlEuQJHVDL&s=10" alt="The Lord of the Rings: The Return of the King" width="500">
-            <br>
-            <a href="https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_return_of_the_king" style="color: #ff7a1a;">View on Rotten Tomatoes</a>
-        </li>
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card movie-card h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="h4 card-title movie-title">The Dark Knight</h2>
+                        <img src="https://thumb.wikimedia.org/wikipedia/en/thumb/1/1c/The_Dark_Knight_%282008_film%29.jpg/250px-The_Dark_Knight_%282008_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="The Dark Knight" class="img-fluid mb-3 align-self-start">
+                        <a href="https://www.rottentomatoes.com/m/the_dark_knight" class="movie-link mt-auto">View on Rotten Tomatoes</a>
+                    </div>
+                </article>
+            </div>
 
-        <li>
-            Pulp Fiction
-            <br>
-            <img src="https://thumb.wikimedia.org/wikipedia/en/thumb/3/3b/Pulp_Fiction_%281994%29_poster.jpg/250px-Pulp_Fiction_%281994%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="Pulp Fiction" width="500">
-            <br>
-            <a href="https://www.rottentomatoes.com/m/pulp_fiction" style="color: #ff7a1a;">View on Rotten Tomatoes</a>
-        </li>
-    </ul>
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card movie-card h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="h4 card-title movie-title">The Lord of the Rings: The Return of the King</h2>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyfE1mCzEAwHXRWhgfrVoVz2D0vpwi2wNqy0I-I1qTURwIKyLlEuQJHVDL&s=10" alt="The Lord of the Rings: The Return of the King" class="img-fluid mb-3 align-self-start">
+                        <a href="https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_return_of_the_king" class="movie-link mt-auto">View on Rotten Tomatoes</a>
+                    </div>
+                </article>
+            </div>
 
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card movie-card h-100">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="h4 card-title movie-title">Pulp Fiction</h2>
+                        <img src="https://thumb.wikimedia.org/wikipedia/en/thumb/3/3b/Pulp_Fiction_%281994%29_poster.jpg/250px-Pulp_Fiction_%281994%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="Pulp Fiction" class="img-fluid mb-3 align-self-start">
+                        <a href="https://www.rottentomatoes.com/m/pulp_fiction" class="movie-link mt-auto">View on Rotten Tomatoes</a>
+                    </div>
+                </article>
+            </div>
 
+        </div>
+    </main>
+</body>
+</html>
