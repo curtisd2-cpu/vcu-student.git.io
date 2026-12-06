@@ -1,1 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Movies</title>
+</head>
+
+<body style="font-family: Arial, sans-serif; text-align: center; background-color: #121212; color: #eaeaea;">
+    <h1 style="color: #ff7a1a;">Search Movies</h1>
+
+    <nav>
+        <a href="index.html" style="color: #ff7a1a;">Home</a> |
+        <a href="Contact.html" style="color: #ff7a1a;">Contact</a>
+    </nav>
+
+    <br>
+
+    <input type="text" id="searchInput" placeholder="Search movies...">
+    <button id="searchButton">Search</button>
+
+    <p id="message"></p>
+    <div id="results"></div>
+
+    <script>
+        // My API key is here
+        var apiKey = "181a22f6";
+
+        var searchInput = document.getElementById("searchInput");
+        var searchButton = document.getElementById("searchButton");
+        var message = document.getElementById("message");
+        var results = document.getElementById("results");
+
+        searchButton.addEventListener("click", function () {
+            var term = searchInput.value;
+            results.innerHTML = "";
+            message.textContent = "";
+
+            fetch("https://www.omdbapi.com/?apikey=" + apiKey + "&s=" + term)
+                .then(function (response) {
+                    return response.json();
+                })
+                .then(function (data) {
+                    if (data.Response == "False") {
+                        message.textContent = data.Error;
+                    } else {
+                        for (var i = 0; i < data.Search.length; i++) {
+                            var movie = data.Search[i];
+                            results.innerHTML += "<h2>" + movie.Title + " (" + movie.Year + ")</h2>" +
+                                "<img src='" + movie.Poster + "' width='200'>";
+                        }
+                    }
+                });
+        });
+    </script>
+</body>
+</html>
 
